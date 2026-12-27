@@ -1,7 +1,7 @@
 # Keel
 
-Scroll a container ship from Asia to Hamburg. At Bab el-Mandeb the route splits: Suez, or the Cape of Good Hope.
+Scroll one box from the quay to the door: a crane loads the ship, it crosses open water, the stack comes off, trucks take it, and the chain locks.
 
-Live page: https://bagdasarianerik-boop.github.io/keel/
+Live page: https://htmlpreview.github.io/?https://github.com/bagdasarianerik-boop/keel/blob/main/index.html
 
-Photographs are real working ships from Unsplash and Pexels. The copy is a late-December 2026 snapshot of the main chokepoints, not a live feed.
+Photographs are real working ports and ships from Unsplash and Pexels. The crane, stack, and trucks are a diagram scrubbed by the scrollbar.

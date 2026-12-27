@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Keel — Asia to North Europe</title>
-  <meta name="description" content="Scroll a real container ship from Asia to Hamburg. Take Suez, or go the long way around the Cape." />
+  <title>Keel — one box, end to end</title>
+  <meta name="description" content="Scroll a crane loading a ship, the crossing, the discharge, and the truck." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,520;9..144,640&family=Outfit:wght@360;480;580&display=swap" rel="stylesheet" />
@@ -14,30 +14,27 @@
   <div id="track">
     <div class="stage">
       <div id="frames"></div>
-      <div class="sky-veil"></div>
-      <div class="sea-veil"></div>
-      <div class="progress" aria-hidden="true"><div id="bar"></div></div>
-
+      <div class="sky"></div>
       <header class="top">
         <div>
           <p class="mark">Keel</p>
-          <p class="sub">Asia → North Europe</p>
+          <p class="sub">One box, end to end</p>
         </div>
         <div class="miles">
           <p id="nm">0 nm</p>
-          <p id="left">10,500 left · 01/08</p>
+          <p id="meta">0/12 on deck · 01/08</p>
         </div>
       </header>
-
-      <div class="watches" id="watches"></div>
       <article class="card" id="card"></article>
-      <nav class="rail" aria-label="Route"><ol id="rail"></ol></nav>
+      <div class="dock" id="dock"></div>
+      <nav class="rail" aria-label="Move"><ol id="rail"></ol></nav>
+      <div class="bar"><div id="fill"></div></div>
     </div>
   </div>
   <footer>
-    <p class="foot-title">A snapshot, not a live feed.</p>
-    <p>Late December 2026. Figures drawn from UNCTAD port and trade totals, Windward and Linerlytica on the Suez return, and public tracking of the Strait of Hormuz. The photographs are real working ships — the track is the Asia–North Europe loop, not one hull’s log.</p>
-    <p>Pictures: Unsplash and Pexels. Scroll the route again and take the other gate.</p>
+    <p class="foot-title">A model on top of real ports.</p>
+    <p>The crane, the stack, and the trucks are a scroll-scrubbed diagram. The photographs behind them are real: a working quay, gantries, a ship under cranes in Hamburg, open water, and a truck gate. One box stands in for a few thousand. The order is the point — yard, crane, ship, crane, truck, door.</p>
+    <p>Pictures: Unsplash and Pexels.</p>
   </footer>
   <script src="voyage.js"></script>
 </body>
